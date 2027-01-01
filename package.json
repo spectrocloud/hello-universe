@@ -53,7 +53,7 @@
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.2.4",
     "@semantic-release/changelog": "^7.0.0",
-    "@semantic-release/exec": "^7.1.0",
+    "@semantic-release/exec": "^8.0.1",
     "@semantic-release/git": "latest",
     "@semantic-release/github": "latest",
     "@semantic-release/npm": "latest",
